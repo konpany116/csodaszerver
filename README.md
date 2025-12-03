@@ -1,0 +1,1 @@
+just sets the ethernet to a static address and starts a dhcp server from there
